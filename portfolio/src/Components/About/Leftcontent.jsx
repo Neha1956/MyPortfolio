@@ -20,7 +20,7 @@ function Leftcontent() {
                 <ul className="text-white pt-2 text-xl">
                  <li> <span  className="text-blue-300">NAME:</span> NEHA KUMARI</li>
                  <li> <span  className="text-blue-300">EMAIL:</span> nehagarhwa5@gmail.com</li>
-                  <li> <span  className="text-blue-300"> LinkedIn:</span> <a href="linkedin.com/in/neha-kumari-cse">linkedin.com/in/neha-kumari-cse</a></li>
+                  <li> <span  className="text-blue-300"> LinkedIn:</span> <a href="https://www.linkedin.com/in/neha-kumari-cse?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B2MPNyQbJQXO4ureEZMnEhQ%3D%3D">linkedin.com/in/neha-kumari-cse</a></li>
                  <li> <span  className="text-blue-300">LANGUAGE:</span> HINDI,ENGLISH</li>
                 </ul>
                
