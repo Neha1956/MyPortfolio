@@ -11,12 +11,14 @@ function Project() {
         {/* Horizontal scrollable row */}
         <div className="flex overflow-x-auto scroll-smooth gap-6 pb-4 whitespace-nowrap mt-10">
           <Cards title="MERN Blog App" demoLink="https://mern-blog-frontend-one-zeta.vercel.app/" codeLink="https://github.com/Neha1956/MERN_BLOG_frontend.git"/>
+           <Cards title="MERN Task Manager App" demoLink="https://task-manager-ebon-psi.vercel.app/"  codeLink="https://github.com/Neha1956/Task_Manager.git" />
+             <Cards title="Movie Explorer" demoLink="https://film-vault-ashy.vercel.app/" codeLink="https://github.com/Neha1956/FilmVault.git" />
+         
           <Cards title="Weather App"  demoLink="https://weather-app-using-react-opal.vercel.app/"
             codeLink="https://github.com/Neha1956/weather_App-using-React.git" imgSrc={icon}/>
-          <Cards title="Movie Explorer" demoLink="https://film-vault-ashy.vercel.app/" codeLink="https://github.com/Neha1956/FilmVault.git" />
-         
+        
           <Cards title="Login_SignUp Page" demoLink="https://login-sign-up-project-neon.vercel.app/"  codeLink="https://github.com/Neha1956/loginSignUp_project.git" />
-          <Cards title="MERN Bookstore App" demoLink=""  codeLink="https://github.com/Neha1956/bookstore_MERN_Project.git" />
+         
          
           
         </div>

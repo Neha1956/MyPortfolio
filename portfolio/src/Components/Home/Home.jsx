@@ -1,5 +1,6 @@
 
 import women from '../../assets/women.png'
+import resume from "../../assets/ResumeNeha.pdf"
 import { Typewriter } from "react-simple-typewriter";
 function Home() {
   return (
@@ -26,7 +27,15 @@ words={["MERN STACK DEVELOPER ", "FRONTEND WEB DEVELOPER", "BACKEND DEVELOPER"]}
         delaySpeed={1500}    // delay before erasing (ms)
 /></div>
 </div>
-<div className='justify-center text-center mt-4 p-2 '> <a href="#contact"><button className='bg-cyan-400 rounded-xl text-black p-2 text-base font-bold border border-white drop-shadow-[0_4px_6px_rgba(0,255,255,0.5)] cursor-pointer hover:border-cyan-300 hover:bg-transparent hover:text-cyan-300 transition duration-300'>HIRE ME</button> </a> </div>
+<div className='justify-center text-center mt-4 p-2  '> 
+
+ <a href={resume} download>
+                 <button className="bg-cyan-400 rounded-xl text-black p-2 text-base font-bold border border-white drop-shadow-[0_4px_6px_rgba(0,255,255,0.5)] cursor-pointer hover:border-cyan-300 hover:bg-transparent hover:text-cyan-300 transition duration-300">
+                   Download Resume
+                 </button>
+               </a>
+ </div>
+
 </div>
 
 

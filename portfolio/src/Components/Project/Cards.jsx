@@ -7,11 +7,13 @@ function Cards({ title, demoLink, codeLink, imgSrc }) {
       </h1>
 
       {/* Image on hover */}
+          {/*
       <img
         src={imgSrc}
         alt={title}
         className="absolute top-0 left-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-300"
       />
+      */}
 
       {/* Buttons */}
       <div className="flex justify-center gap-4 mt-4 relative z-10">

@@ -13,7 +13,7 @@ function Navbar() {
       <div className="flex justify-between pl-10 pr-10 text-xl p-4 fixed top-0 left-0  w-full z-50 backdrop-blur shadow shadow-gray-800">
         <div className="border border-cyan-400 rounded-md">
           <h2 className="bg-gradient-to-r from-cyan-400 to-white bg-clip-text text-transparent font-bold text-4xl">
-            𝒩
+            NK
           </h2>
         </div>
 
